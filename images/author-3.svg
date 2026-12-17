@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="g_SR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#004047"/>
+      <stop offset="100%" stop-color="#012529"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="100" fill="url(#g_SR)"/>
+  <circle cx="100" cy="100" r="92" fill="none" stroke="#F67E7D" stroke-width="4" opacity="0.8"/>
+  <circle cx="100" cy="76" r="28" fill="#F67E7D" opacity="0.22"/>
+  <path d="M46 168c10-32 32-48 54-48s44 16 54 48" fill="#F67E7D" opacity="0.22"/>
+  <text x="100" y="114" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF" letter-spacing="2">SR</text>
+</svg>
